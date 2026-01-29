@@ -1,0 +1,1 @@
+let age = 20 > 18 ? console.log("Old enough to watch movie") : console.log("Not old enough for movie");
